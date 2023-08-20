@@ -1,1 +1,1 @@
-Welcome to the bartab_policies wiki!
+This wiki holds the policies applicable to the Bar Tab mobile application.
